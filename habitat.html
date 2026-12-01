@@ -449,7 +449,8 @@ if (typeof document !== 'undefined') (function () {
       label: function (v) { return 'Tier ' + v; } },
     { id: 'type',  title: 'Habitat type', values: function (a) { return a.usable; } },
     { id: 'range', title: 'Native range', values: function (a) { return a.ranges; } },
-    { id: 'biome', title: 'Biome',        values: function (a) { return a.biomes; } }
+    { id: 'biome', title: 'Biome',        values: function (a) { return a.biomes; } },
+    { id: 'walk',  title: 'Walkthrough',  values: function (a) { return a.guests ? ['Guests can enter'] : []; } }
   ];
   var filterSel = {};   // group id -> { normalized option: true }
   var filterOpts = {};  // group id -> [{ key, text, n }]
